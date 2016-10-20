@@ -12,4 +12,4 @@ Certainlly, there won`t be translation in english for any part of wiki, after al
 
 如果内容存在侵权，或者需要署名的情况，请在issue中提出，或者发送gmail给我，我会在第一时间处理，删除或者提供原作者版权信息。
 
-If there is any infringement or need to be signed, please report an issue or send an email for me . I will delete any dimention which have  infringement of copyright or give an copyright information on it.
+If there is any infringement or need to be signed, please report an issue or send an email for me . I will give an copyright information on it or delete any dimention which have  infringement of copyright 
