@@ -10,7 +10,7 @@ This page will tell you how to use react as a beginner.
 
 我推荐你使用chrome插件来处理一些react的操作，因为依靠断点判断react的状态变化时困难且不方便的，通过chrome中心可以快速的获得插件，你可以在chrome的开发者工具中看到这个插件大概长这个样子:
 
-I suggest you to use this plugin called `react` to treat some trouble of react,because watching a status on react is inconvenient by breakpoint. If you need , chrome`s plugin center is a better way.After Installation, this plugin look like following picture in chrome`s developer tools.
+I suggest you to use this plugin called `react` to treat some trouble of react,because watching a status on react is inconvenient by breakpoint. If you need , chrome's plugin center is a better way.After Installation, this plugin look like following picture in chrome's developer tools.
 
 ![react plugin](/react/image/react-plugin.jpg)
 
